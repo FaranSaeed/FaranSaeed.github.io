@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faran Saeed | Data Science Researcher</title>
+  <meta name="claude:search" content="A dark, animated one-page portfolio for a data science researcher, with an interactive neural-network hero, project cards with filters, publications, skills, certifications and contact. It works like a personal website or developer CV page, with scroll animations, a command palette and glowing ember-orange accents." />
+  <meta name="description" content="Faran Saeed, BS Data Science student at UET Peshawar. Machine learning, computer vision and NLP projects, with real results. Best Paper, ICCRIDM-2026." />
+  <meta name="author" content="Faran Saeed" />
+  <meta name="keywords" content="Faran Saeed, data science, research papers, machine learning, computer vision, NLP, deepfake detection, crack segmentation, UET Peshawar" />
+  <meta name="theme-color" content="#0b0d10" />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Faran Saeed | Data Science Researcher" />
+  <meta property="og:description" content="ML, computer vision and NLP projects with honest, measured results." />
+  <meta property="og:url" content="https://faransaeed.github.io/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b0d10'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='%23ff7a45' font-family='monospace'>F</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Faran Saeed",
+    "jobTitle": "Data Science & AI Student",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Engineering and Technology Peshawar" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Peshawar", "addressRegion": "Khyber Pakhtunkhwa", "addressCountry": "PK" },
+    "url": "https://faransaeed.github.io/",
+    "sameAs": ["https://github.com/FaranSaeed"]
+  }
+  </script>
+</head>
+<body>
+  <!-- PRELOADER -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <p class="loader-name">faran<span>.</span></p>
+      <div class="loader-bar"><i id="loaderBar"></i></div>
+      <p class="loader-pct mono"><span id="loaderPct">0</span>%</p>
+    </div>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="logo">faran<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#certs">Certs</a>
+      <a href="#community">Community</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+      <span class="nav-pill" id="navPill" aria-hidden="true"></span>
+    </nav>
+    <button class="kbd-btn" id="openPalette" aria-label="Open quick menu"><span>Quick menu</span><kbd>Ctrl K</kbd></button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-glow two" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-grid">
+          <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="dot"></span> Best Paper · ICCRIDM-2026 · UET Peshawar</p>
+
+        <h1 class="split" aria-label="Faran Saeed">Faran Saeed</h1>
+
+        <p class="hero-title reveal">Data Science Researcher · <span class="accent-text typed" id="typed" data-words="ML, Computer Vision &amp; NLP|Deepfake Detection|Structural Health Monitoring|Honest, measured results">ML, Computer Vision &amp; NLP</span><span class="caret" aria-hidden="true"></span></p>
+
+        <p class="hero-lead reveal">
+          I build machine-learning models for real engineering problems and write them up as
+          journal articles, conference papers and review papers. If a score looks too good to be true,
+          I find out why before I publish it.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-primary">See my work <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="assets/Faran-Saeed-CV.pdf" class="btn btn-ghost" download>Download CV <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="#contact" class="btn btn-ghost">Say hello <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></a>
+          <a href="https://github.com/FaranSaeed" class="icon-link" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/faran-saeed-56b169358" class="icon-link" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM7.1 20.5H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>
+          </a>
+        </div>
+          </div>
+          <figure class="portrait reveal" id="portrait">
+            <span class="portrait-ring" aria-hidden="true"></span>
+            <span class="portrait-orbit" aria-hidden="true"><i></i></span>
+            <img src="assets/faran-saeed.jpg" alt="Faran Saeed" width="600" height="600" />
+            <figcaption class="portrait-badge"><b>★ Best Paper</b><span>ICCRIDM-2026</span></figcaption>
+          </figure>
+        </div>
+
+        <ul class="hero-stats reveal">
+          <li><strong>Best Paper</strong><span>ICCRIDM-2026 conference</span></li>
+          <li><strong class="mono">0.761</strong><span>Dice score, crack segmentation</span></li>
+          <li><strong class="mono">96.40%</strong><span>Deepfake detection accuracy</span></li>
+          <li><strong class="mono">93.5%</strong><span>Human vs AI text, 7 sources</span></li>
+        </ul>
+        <a href="#about" class="scroll-hint" aria-label="Scroll to About"><span></span></a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-tag reveal">01 / About</p>
+        <h2 class="section-title reveal">Honest numbers over high numbers.</h2>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Hi, I'm Faran. I'm in my 5th semester of BS Data Science
+              at UET Peshawar, and I like working where machine learning meets real engineering:
+              cracks in concrete, electricity prices, fake faces and medical images.
+            </p>
+            <p>
+              I care more about whether a result holds up than how big it looks. In my crack
+              segmentation paper, the biggest lesson was that messy labels, not the model, were
+              holding things back. That paper went on to win Best Paper at ICCRIDM-2026.
+            </p>
+            <p>
+              Away from the keyboard, I design AI lessons for kids and help run a student tech community.
+            </p>
+
+            <h3 class="mini-title">Research interests</h3>
+            <ul class="chips">
+              <li>AI for electrical power systems</li>
+              <li>Structural health monitoring</li>
+              <li>Deepfake detection</li>
+              <li>NLP</li>
+              <li>Mental-health text analysis</li>
+            </ul>
+          </div>
+
+          <aside class="fact-card reveal">
+            <dl>
+              <div><dt>Education</dt><dd>BS Data Science, UET Peshawar<br /><span class="muted">2024 – 2028</span></dd></div>
+              <div><dt>Location</dt><dd>Peshawar, Khyber Pakhtunkhwa, Pakistan</dd></div>
+              <div><dt>Focus</dt><dd>Machine Learning · Computer Vision · NLP</dd></div>
+              <div>
+                <dt>Building now</dt>
+                <dd>
+                  <span class="live"></span>AI fault analytics for 3-phase induction motors (Simulink-generated data)<br />
+                  <span class="live"></span>EMG-controlled prosthetic arm, gesture recognition on 10-subject data
+                </dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <!-- RESEARCH & AWARDS -->
+    <section class="section" id="research">
+      <div class="container">
+        <p class="section-tag reveal">02 / Research &amp; Awards</p>
+        <h2 class="section-title reveal">Research that holds up, written to publish.</h2>
+        <p class="section-lead reveal">I take a project from idea to paper: literature review, experiments,
+          honest evaluation and a clean manuscript in LaTeX, ready for a journal or a conference.</p>
+
+        <div class="write-grid">
+          <article class="write-card reveal">
+            <span class="write-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Journal articles</h3>
+            <p class="muted">Full-length research papers with reproducible methods and results.</p>
+            <span class="write-proof">Forthcoming in IJIST</span>
+          </article>
+          <article class="write-card reveal">
+            <span class="write-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5h16v10H4z M8 19h8 M12 15v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Conference papers</h3>
+            <p class="muted">Focused papers and talks, in IEEE format, presented to an audience.</p>
+            <span class="write-proof">Best Paper, ICCRIDM-2026</span>
+          </article>
+          <article class="write-card reveal">
+            <span class="write-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5h6v14H4z M14 5h6v14h-6z M7 9h0 M17 9h0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Review papers</h3>
+            <p class="muted">Structured surveys that compare methods, data and evaluation practice.</p>
+            <span class="write-proof">Induction-motor ML review</span>
+          </article>
+        </div>
+
+        <div class="awards">
+          <div class="award-card reveal">
+            <span class="award-icon" aria-hidden="true">★</span>
+            <div>
+              <p class="award-name">Best Paper — Technical Session III</p>
+              <p class="muted">ICCRIDM-2026 · AI, Digital Technologies &amp; Renewable Energy</p>
+            </div>
+          </div>
+          <div class="award-card reveal">
+            <span class="award-icon" aria-hidden="true">◆</span>
+            <div>
+              <p class="award-name">Author Award</p>
+              <p class="muted">ICCRIDM-2026 · UET Peshawar · Nov 2026</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="mini-title reveal">Publications &amp; papers</h3>
+        <ol class="pubs" id="pubs">
+          <li class="pub reveal">
+            <span class="pub-year mono">2026</span>
+            <div>
+              <p class="pub-title">Deep Learning-Based Crack Segmentation and Width Quantification for Structural Health Monitoring</p>
+              <p class="pub-authors"><strong>Faran Saeed</strong>*, Ayesha Nageen, Jawaria Javed, Syed Misbah Un Noor · *corresponding author</p>
+              <p class="pub-venue">
+                <span class="status status-done">Presented</span> ICCRIDM-2026, UET Peshawar · Best Paper, Technical Session III
+              </p>
+              <p class="pub-venue">
+                <span class="status status-soon">Forthcoming</span> International Journal of Innovations in Science &amp; Technology (IJIST)
+              </p>
+            </div>
+          </li>
+          <li class="pub reveal">
+            <span class="pub-year mono">—</span>
+            <div>
+              <p class="pub-title">Machine Learning for Induction Motor Fault Diagnosis Under Varying Operating Conditions: A Review of Robustness, Data and Evaluation Practice</p>
+              <p class="pub-venue"><span class="status">Review</span> Manuscript</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section-tag reveal">03 / Featured Projects</p>
+        <h2 class="section-title reveal">Results first. Caveats included.</h2>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" data-filter="research" aria-pressed="false">Research</button>
+          <button class="filter" data-filter="ml" aria-pressed="false">ML</button>
+          <button class="filter" data-filter="apps" aria-pressed="false">Apps</button>
+        </div>
+
+        <div class="project-grid">
+
+          <!-- 1. Crack segmentation -->
+          <article class="project featured" data-cat="research ml apps">
+            <div class="project-top">
+              <span class="award">★ Best Paper · ICCRIDM-2026</span>
+              <span class="cats">Research · ML · App</span>
+            </div>
+            <h3>Deep Learning-Based Crack Segmentation and Width Quantification for Structural Health Monitoring</h3>
+            <p class="summary">
+              Segments structural cracks and converts pixel measurements into real-world millimetre widths
+              using skeletonization and a distance transform. Built on an 11,298-image merged dataset;
+              a separate run curated a clean subset of 5,176 image-mask pairs.
+            </p>
+            <ul class="metrics">
+              <li><strong>0.761</strong><span>Dice</span></li>
+              <li><strong>0.616</strong><span>IoU</span></li>
+              <li><strong>3,098</strong><span>image-mask pairs</span></li>
+            </ul>
+            <p class="insight"><span>Finding:</span> annotation inconsistency across sub-datasets, not model capacity, was the bottleneck. EfficientNet-B3 and higher resolution gave negligible gains.</p>
+            <ul class="badges">
+              <li>PyTorch</li><li>U-Net · ResNet34</li><li>segmentation-models-pytorch</li><li>scikit-image</li><li>SciPy</li><li>Streamlit</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/FaranSaeed/crack-segmentation-width-quantification" target="_blank" rel="noopener">GitHub →</a>
+              <span class="note">With Ayesha Nageen &amp; Jawaria Javed · guided by Syed Misbah Un Noor · journal version forthcoming (IJIST)</span>
+            </div>
+          </article>
+
+          <!-- 2. Deepfake detection -->
+          <article class="project featured" data-cat="ml apps">
+            <div class="project-top">
+              <span class="cats">ML · App</span>
+            </div>
+            <h3>Deepfake Detection with EfficientNet-B4 + AiForensic</h3>
+            <p class="summary">
+              Two-phase transfer learning on FakeAVCeleb v1.2 with diversity-aware sampling (5 frames per person,
+              999 people, ~9,987 images). Shipped as a Streamlit app (image + video, majority vote over every
+              10th frame) and AiForensic, a full-stack FastAPI + React web app serving the same model.
+            </p>
+            <ul class="metrics">
+              <li><strong>96.40%</strong><span>accuracy</span></li>
+              <li><strong>99.17%</strong><span>AUC-ROC</span></li>
+              <li><strong>96.24%</strong><span>F1</span></li>
+            </ul>
+            <p class="insight"><span>Integrity:</span> I discarded an earlier 99%+ result that was identity-biased and re-ran everything to get 96.40% on a held-out test set. Next step: a person-level split.</p>
+            <ul class="badges">
+              <li>EfficientNet-B4</li><li>Transfer learning</li><li>OpenCV</li><li>Streamlit</li><li>FastAPI</li><li>React / Vite</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/FaranSaeed/deepfake-detection-efficientnet-b4" target="_blank" rel="noopener">GitHub →</a>
+              <span class="note">97.19% precision · 95.31% recall · also LaTeX thesis, IEEE paper, 13-slide deck</span>
+            </div>
+          </article>
+
+          <!-- 3. Electricity price forecasting -->
+          <article class="project" data-cat="research ml">
+            <div class="project-top">
+              <span class="cats">Research · ML</span>
+            </div>
+            <h3>Electricity Price Forecasting &amp; Load Scheduling</h3>
+            <p class="summary">
+              Forecasts real day-ahead hourly prices (PJM ComEd, 52,416 hours) with leak-free features, then schedules
+              flexible load into the cheapest hours. Scheduling on the forecast captures ~92% of the perfect-foresight saving.
+            </p>
+            <ul class="metrics">
+              <li><strong>−27.8%</strong><span>MAE vs persistence</span></li>
+              <li><strong>23.5%</strong><span>bill saving (vs 15.3% fixed TOU)</span></li>
+              <li><strong>3.70</strong><span>MAE $/MWh, test year</span></li>
+            </ul>
+            <p class="insight"><span>Honest result:</span> the DNN ensemble beats persistence and LSTM, but is statistically tied with XGBoost (p = 0.96), and the README says so.</p>
+            <ul class="badges">
+              <li>DNN ensemble</li><li>XGBoost</li><li>LSTM</li><li>Ridge</li><li>TensorFlow</li><li>Diebold-Mariano test</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/FaranSaeed/electricity-price-forecasting-load-scheduling" target="_blank" rel="noopener">GitHub →</a>
+              <span class="note">Chronological split · test year 2018 · 3-seed ensembles</span>
+            </div>
+          </article>
+
+          <!-- 4. AI text detection -->
+          <article class="project" data-cat="ml">
+            <div class="project-top">
+              <span class="cats">ML</span>
+            </div>
+            <h3>Multi-Class Detection of Human vs AI-Generated Text</h3>
+            <p class="summary">
+              Identifies who wrote a text: a human, ChatGPT, DeepSeek, Gemini, Grok, Claude or LLaMA. Compared TF-IDF + SVM,
+              Logistic Regression and Naive Bayes against an LSTM on 66K texts, then audited the data.
+            </p>
+            <ul class="metrics">
+              <li><strong>93.5%</strong><span>SVM, de-duplicated</span></li>
+              <li><strong>7</strong><span>classes</span></li>
+              <li><strong>16.6%</strong><span>test leak found</span></li>
+            </ul>
+            <p class="insight">Honest result: 94.6% dropped to 93.5% after removing duplicate texts shared between train and test.
+              The audit also found a topic/length shortcut and noisy labels, documented in the README.</p>
+            <ul class="badges"><li>TF-IDF</li><li>Linear SVM</li><li>LSTM</li><li>scikit-learn</li><li>Data audit</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/FaranSaeed/ai-text-detection" target="_blank" rel="noopener">GitHub →</a>
+              <span class="note">Human + 6 LLMs · 4 models compared</span>
+            </div>
+          </article>
+
+          <!-- 5. Capsule endoscopy -->
+          <article class="project" data-cat="ml">
+            <div class="project-top"><span class="cats">ML · Medical imaging</span></div>
+            <h3>Capsule Endoscopy AI: GI-Tract Region Classification</h3>
+            <p class="summary">
+              Fine-tuned YOLOv8m-cls to tell whether an endoscopy frame shows the stomach, small intestine or
+              large intestine, so long capsule recordings can be sorted by region automatically. Trained on 5,128 GastroVision images.
+            </p>
+            <ul class="metrics">
+              <li><strong>92.6%</strong><span>validation accuracy</span></li>
+              <li><strong>0.96</strong><span>stomach recall</span></li>
+              <li><strong>3</strong><span>GI regions</span></li>
+            </ul>
+            <ul class="badges"><li>YOLOv8</li><li>Ultralytics</li><li>PyTorch</li><li>Transfer learning</li><li>Medical imaging</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/FaranSaeed/capsule-endoscopy-project" target="_blank" rel="noopener">GitHub →</a>
+              <span class="note">Weakest class: large intestine (0.84 recall)</span>
+            </div>
+          </article>
+
+          <!-- 6. Psychological state detection -->
+          <article class="project" data-cat="research ml">
+            <div class="project-top"><span class="cats">Research · ML</span></div>
+            <h3>Multi-Task Psychological State Detection from Tweets</h3>
+            <p class="summary">
+              One shared RoBERTa encoder with three heads, trained jointly to predict a tweet's emotion (8 classes),
+              emotion intensity (0–1) and psychological risk level (3 classes). Tested on 9,000 held-out tweets.
+            </p>
+            <ul class="metrics">
+              <li><strong>86.9%</strong><span>emotion accuracy</span></li>
+              <li><strong>0.80</strong><span>intensity Pearson r</span></li>
+              <li><strong>84.3%</strong><span>risk-level accuracy</span></li>
+            </ul>
+            <ul class="badges"><li>RoBERTa</li><li>Multi-task learning</li><li>PyTorch</li><li>Hugging Face</li><li>NLP</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/FaranSaeed/psychological-state-detection-tweets" target="_blank" rel="noopener">GitHub →</a>
+              <span class="note">60K tweets · macro-F1 0.870 · research model, not a clinical tool</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <p class="section-tag reveal">04 / Skills</p>
+        <h2 class="section-title reveal">Tools I've shipped with, not just listed.</h2>
+
+        <div class="skill-groups">
+          <div class="skill-group reveal">
+            <h3><span class="mono">01</span> ML &amp; Deep Learning</h3>
+            <ul class="badges"><li>Python</li><li>PyTorch</li><li>TensorFlow / Keras</li><li>scikit-learn</li><li>XGBoost</li><li>Google Colab</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="mono">02</span> Computer Vision</h3>
+            <ul class="badges"><li>OpenCV</li><li>segmentation-models-pytorch</li><li>scikit-image</li><li>SciPy</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="mono">03</span> Apps &amp; Deployment</h3>
+            <ul class="badges"><li>Streamlit</li><li>FastAPI</li><li>React / Vite</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="mono">04</span> Data, BI &amp; Simulation</h3>
+            <ul class="badges"><li>Power BI</li><li>Simulink</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="mono">05</span> Research &amp; Writing</h3>
+            <ul class="badges"><li>LaTeX / Overleaf</li><li>IEEEtran (conference &amp; journal)</li><li>APA 7</li></ul>
+          </div>
+        </div>
+
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>scikit-learn</span><span>XGBoost</span><span>OpenCV</span><span>U-Net</span><span>EfficientNet</span><span>RoBERTa</span><span>YOLOv8</span><span>FastAPI</span><span>React</span><span>Streamlit</span><span>LaTeX</span><span>Simulink</span><span>Power BI</span>
+          </div>
+        </div>
+
+        <h3 class="mini-title reveal">Methods, and where I've used them</h3>
+        <ul class="methods reveal">
+          <li><strong>Transfer learning</strong><span>EfficientNet-B4 deepfake detector · 7 architectures on Pak-Fruits-35</span></li>
+          <li><strong>Semantic segmentation</strong><span>U-Net (ResNet34) for structural cracks</span></li>
+          <li><strong>Pixel-to-mm measurement</strong><span>Skeletonization + distance transform for crack width</span></li>
+          <li><strong>Time-series forecasting</strong><span>DNN, XGBoost and LSTM ensembles on PJM day-ahead prices, with significance tests</span></li>
+          <li><strong>Text classification</strong><span>TF-IDF + Linear SVM for 7-way AI-text attribution · multi-task RoBERTa for tweet emotion &amp; risk</span></li>
+          <li><strong>Leakage-safe evaluation</strong><span>Caught and discarded an identity-biased deepfake result · found a 16.6% duplicate leak in AI-text data · held-out tests</span></li>
+          <li><strong>Full-stack ML serving</strong><span>FastAPI inference API + React frontend (AiForensic)</span></li>
+          <li><strong>Dimensionality reduction</strong><span>SVD / PCA feature engineering lab</span></li>
+        </ul>
+      </div>
+    </section>
+    <!-- CERTIFICATIONS -->
+    <section class="section" id="certs">
+      <div class="container">
+        <p class="section-tag reveal">05 / Certifications</p>
+        <h2 class="section-title reveal">Certified.</h2>
+
+        <div class="cert-grid">
+          <article class="cert reveal">
+            <div class="cert-head">
+              <span class="cert-issuer mono">Microsoft</span>
+              <span class="cert-date mono">Jun 2026</span>
+            </div>
+            <h3>Microsoft Certified: Azure AI Fundamentals</h3>
+            <p class="muted">Core AI and machine learning concepts and Azure AI services.</p>
+            <a href="https://learn.microsoft.com/en-us/users/faransaeed-8245/credentials/fe780b832707f5f4" class="cert-link" target="_blank" rel="noopener">Verify credential →</a>
+          </article>
+
+          <article class="cert reveal">
+            <div class="cert-head">
+              <span class="cert-issuer mono">NAVTTC · UET Peshawar</span>
+              <span class="cert-date mono">Jun 2026</span>
+            </div>
+            <h3>PM Youth Skills Development Program: Machine Learning, Deep Learning &amp; AI</h3>
+            <p class="muted">Feb – May 2026 at UET Peshawar (PMYSDP Batch III). Completed with an <span class="grade">A+</span> grade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- TEACHING & COMMUNITY -->
+    <section class="section" id="community">
+      <div class="container">
+        <p class="section-tag reveal">06 / Teaching &amp; Community</p>
+        <h2 class="section-title reveal">Beyond the models.</h2>
+
+        <div class="community-grid">
+          <article class="comm reveal">
+            <span class="comm-kicker mono">Teaching</span>
+            <h3>NovaMind Academy</h3>
+            <p class="muted">
+              Designed the curriculum and a 20-slide pitch deck for an 8-week AI literacy academy for kids.
+              Built animated HTML slide decks for "AI for Beginners".
+            </p>
+            <ul class="badges"><li>Scratch</li><li>Python</li><li>micro:bit</li><li>Teachable Machine</li><li>Prompt engineering</li></ul>
+          </article>
+
+          <article class="comm reveal">
+            <span class="comm-kicker mono">Community</span>
+            <h3>TechNova</h3>
+            <p class="muted">
+              Founding research team member of a student tech community. Owned the technical domains,
+              service catalogue, skill-gap analysis and 3 pilot projects.
+            </p>
+            <ul class="badges"><li>Founding member</li><li>Skill-gap analysis</li><li>3 pilot projects</li></ul>
+          </article>
+
+          <article class="comm reveal">
+            <span class="comm-kicker mono">Writing</span>
+            <h3>Content writing</h3>
+            <p class="muted">
+              Wrote UK-English SEO guides for the FIT &amp; FUN! Shopify store.
+            </p>
+            <ul class="badges"><li>SEO</li><li>UK English</li><li>Shopify</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <p class="section-tag reveal">07 / Contact</p>
+        <h2 class="contact-title reveal">Let's build something <span>honest</span>.</h2>
+        <p class="contact-lead reveal">
+          I'm open to research collaborations, co-authoring papers, internships and ML projects. Drop me a line,
+          I usually reply within a day.
+        </p>
+
+        <div class="email-row reveal">
+          <a href="mailto:faransaeed2020@gmail.com" class="email-link">faransaeed2020@gmail.com</a>
+          <button class="copy-btn" id="copyEmail" data-email="faransaeed2020@gmail.com" aria-label="Copy email address">Copy</button>
+        </div>
+
+        <ul class="contact-links reveal">
+          <li><a class="btn btn-ghost" href="https://github.com/FaranSaeed" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+          <li><a class="btn btn-ghost" href="https://www.linkedin.com/in/faran-saeed-56b169358" target="_blank" rel="noopener">LinkedIn <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+          <li><a class="btn btn-primary" href="assets/Faran-Saeed-CV.pdf" download>Download CV <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+        </ul>
+        <p class="contact-loc mono reveal">📍 Peshawar, Khyber Pakhtunkhwa, Pakistan</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Faran Saeed</span>
+      <span class="muted">Hand-built with HTML, CSS &amp; JS · Hosted on GitHub Pages</span>
+      <a href="#hero" class="to-top" aria-label="Back to top">↑ Top</a>
+    </div>
+  </footer>
+
+  <a href="#hero" class="fab-top" id="fabTop" aria-label="Back to top"><svg class="fab-ring" viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="23" id="fabCircle"/></svg><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <!-- COMMAND PALETTE -->
+  <div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Quick menu" hidden>
+    <div class="palette-box">
+      <input id="paletteInput" type="text" placeholder="Jump to a section or action…" autocomplete="off" aria-label="Search sections and actions" />
+      <ul id="paletteList" role="listbox"></ul>
+      <p class="palette-foot mono">↑ ↓ to move · Enter to open · Esc to close</p>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
