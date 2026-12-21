@@ -679,3 +679,5 @@ body.loading { overflow: hidden; }
   .pubs::before { transform: scaleY(1); }
   .pub::before { transform: scale(1); }
 }
+
+html, body { overflow-x: clip; }
